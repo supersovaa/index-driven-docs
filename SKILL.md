@@ -9,6 +9,12 @@ When creating a documentation tree or subtree, apply the project’s documentati
 
 Give files and directories names that explain their subject. Use each directory’s index to show hierarchy and reading order.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 文書の作成・改訂 | 文書ツリーを新設する |
+
 ## Scope
 
 Use `docs/` as the default documentation root for a new general-purpose project unless another root is more appropriate.
